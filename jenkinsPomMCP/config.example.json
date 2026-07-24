@@ -1,0 +1,51 @@
+{
+  "jenkins": {
+    "url": "http://illincmm053:8080",
+    "auth": {
+      "username": "your-jenkins-username",
+      "apiToken": "your-jenkins-api-token"
+    },
+    "basePath": "/job/CPQ"
+  },
+  "microservices": {
+    "resolve.version.cpq.common": {
+      "jobName": "cpq-common",
+      "description": "CPQ Common Base Libraries"
+    },
+    "version.productconfigurationentity": {
+      "jobName": "productconfigurationentity-ms",
+      "description": "Product Configuration Entity MS"
+    },
+    "version.processmonitoring": {
+      "jobName": "processmonitoring-ms",
+      "description": "Process Monitoring MS"
+    },
+    "version.siteagreementitem": {
+      "jobName": "siteagreementitem-ms",
+      "description": "Site Agreement Item MS"
+    },
+    "version.framework-agreement": {
+      "jobName": "framework-agreement-ms",
+      "description": "Framework Agreement MS"
+    },
+    "version.productofferingagreement": {
+      "jobName": "productofferingagreement-ms",
+      "description": "Product Offering Agreement MS"
+    },
+    "version.c1tosqoentitymngmt": {
+      "jobName": "c1tosqoentitymngmt-ms",
+      "description": "C1 to SQO Entity Management MS"
+    }
+  },
+  "projectToJobMapping": {
+    "productconfiguration-experience": "productconfiguration-experience-ms",
+    "processmonitoring": "processmonitoring-ms",
+    "siteagreementitem": "siteagreementitem-ms",
+    "framework-agreement": "framework-agreement-ms",
+    "productofferingagreement": "productofferingagreement-ms",
+    "c1tosqoentitymngmt": "c1tosqoentitymngmt-ms",
+    "cpq-common": "cpq-common",
+    "cust-cpq-common": "cust-cpq-common"
+  },
+  "specialJobsWithoutMsSuffix": ["cpq-common", "cust-cpq-common"]
+}

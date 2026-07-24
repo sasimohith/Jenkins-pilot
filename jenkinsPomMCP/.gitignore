@@ -1,0 +1,29 @@
+# .gitignore
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Configuration (contains credentials)
+config.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backups
+*.backup
+
